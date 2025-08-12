@@ -15,7 +15,9 @@ const FoodItem = ({id,name,price,description,image}) => {
                 !cartItems[id] ? <img className='add' onClick={()=> addToCart(id)} src={assets.add_icon_white}/>: 
                 <div className="food-item-counter">
                     <img onClick={()=>removeFromCart(id)} src={assets.remove_icon_red} alt="" />
-                    <p>{cartItems[id]}</p>
+                        <div>
+                            <p>{cartItems[id]}</p>
+                        </div>
                     <img onClick={()=>addToCart(id)}  src={assets.add_icon_green} alt="" />
                 </div>
             }
